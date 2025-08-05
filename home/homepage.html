@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>
+        Restaurant Menu
+    </title>
+
+</head>
+<body style="font-family:Arial;background-color:#fefefe;padding:20px;">
+
+        <h1 style="text-align:center;">{{restaurant_name}}</h1>
+        <ul style="list_style:none;">
+            {% for item in menu_items %}
+                <li style="padding:15px:margin-bottom:10px;">
+                    <h3>{{item.item_name}}</h3>
+                    <p>{{item.item_description}}</p>
+                    <p>₹{{item.item_price}}</p>
+                </li>
+            {% endfor %}
+        </ul>
+        <div>
+            <a href="/api/about/">About Us</a>
+        </div>
+</body>
+</html>
