@@ -1,3 +1,1 @@
-from django.test import TestCase
-
-# Create your tests here.
+7b94a7c
