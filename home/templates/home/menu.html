@@ -1,0 +1,38 @@
+{% extends 'home.html' %}
+{% include 'partials/breadcrubms.html' %}
+{% block title %} Menu -{{ restaurant_name}}{% endblock %}
+    <link rel="styelsheet" href="{ % static 'css/style.css' %}">
+        
+{% block content %}
+    <h1> Welcome to {{ restaurant_name }}</h1>
+    <p><strong>Phone:</strong> {{ restaurant_phone}}</p>
+
+    <!--Menu Item -->
+    {% if menu_items %}
+        {% for item in menu_items %}
+            <div class ="menu-item">
+                {% if item.image %}
+                    <img src="{{ item.image.url }}" alt="{{ item.name}}" class="item-image">
+                {% endif %}
+                
+                <h2>{{ item.name}}
+                <p>{{ item.description}}</p>
+                <p class="price">Rs{{item.price}}</p>
+            </div>
+        {% endfor %}
+    {% else %}
+        <p>No Menu items available.</p>
+    {% endif %}
+
+    <!---- Address and map--->
+    <section class="location">
+        <h2>Our Location</h2>
+        <p><strong>Address:</strong>{{ restaurant_address }}</p>
+        <iframe
+           src="https://www.google.com/maps/embed?pb=YOUR_LINK_HERE"
+           width="100%" height="300" style="border:0;" allowfullscreen="" leading="lazy">
+        </iframe>
+    </section>
+{% endblock %}
+
+        

@@ -1,11 +1,20 @@
 from django.contrib import admin
-from .models import *
+from .models import Product, Special, Chef
 
 
-# Custom Admins
-class ItemAdmin(admin.ModelAdmin):
-    list_display = ['item_name','item_price','created_at']
+@admin.register(Product)
+class ProductAdmin(admin.ModelAdmin):
+    list_display = ['name', 'description', 'price', 'available']
+    search_fields = ['name']
 
 
-# Register your models here.
-admin.site.register(Item,ItemAdmin)
+@admin.register(Special)
+class SpecialAdmin(admin.ModelAdmin):
+    list_display = ['item_name', 'description', 'price', 'date']
+    search_fields = ['item_name']
+
+
+@admin.register(Chef)
+class ChefAdmin(admin.ModelAdmin):
+    list_display = ['name', 'bio']
+    search_fields = ['name']
