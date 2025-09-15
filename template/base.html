@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+        <title>{% block title %}Flavours of India{% endblock%}</title>
+        <style>
+            body { font-family:Arial, sans-serif; margin:0; padding:0;}
+            footer{
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            position:fixed;
+            bottom:0;
+            width:100%;
+            }
+            .content { padding-bottom: 60px; }
+        </style>
+    </head>
+    <body>
+        <div class="content">
+        {% block content %}{% endblock %}
+        </div>
+
+        <footer>
+            &copy; 2025 Flavours of India. All rights reserved.
+        </footer>
+    </body>
+</html>
