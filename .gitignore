@@ -1,0 +1,19 @@
+node_modules/
+.env
+venv/
+__pycache__/
+
+# Python
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+
+
+# Django specific
+*.log
+*.pot
+*.pyc
+db.sqlite3
+media/
+staticfiles/
