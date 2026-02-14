@@ -1,0 +1,16 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>404 - Page Not Found</title>
+    </head>
+    <body style="margin: 0; font-family: 'Segoe UI', sans-serif; background: #fffdf7; color: #333; display: flex; align-items: center; justify-content: center ; height: 100vh;">
+        <main style="text-align: center; max-width: 480px; padding: 0 16px;">
+        <h1 style="font-size: 3rem; color: #e44d26; margin-bottom: 10px">>404</h1>
+        <p style="font-size: 1.2rem; margin-bottom: 20px;">Oops! The page you're looking for doesn't exist.</p>
+         <a href="{% url 'home:home' %}" style="display: inline-block; padding: 10px 20px; background: #e44d26; color: #fff; border-radius: 5px; text-decoration: none;"><- Go Back Home</a>
+        </main>
+    </body>
+</html>

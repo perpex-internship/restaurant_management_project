@@ -1,0 +1,29 @@
+{% load static %}
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Contact {{ restaurant_name }} — Get in Touch</title>
+</head>
+<body style="margin: 0; font-family: 'Segoe UI', sans-serif; background: #fffdf7; color: #222;">
+    <!-- Header -->
+    {% include "menu/header.html" %}
+    <!-- Main -->
+    <main style="max-width: 980px; margin: 40px auto; padding: 0 16px;">
+        <h2 style="font-size: 2rem; margin-bottom: 20px; color: #333;">Contact {{ restaurant_name }}</h2>
+        <p>We’d love to hear from you. Reach out to us through the details below:</p>
+
+        <ul style="list-style-type: none; padding-left: 0; color: #555;">
+            <li><strong>Phone:</strong> {{ phone_number }}</li>
+            <li><strong>Email:</strong> {{ email }}</li>
+            <li><strong>Address:</strong> {{ address }}</li>
+        </ul>
+    </main>
+    <!-- Footer -->
+    <footer style="text-align: center; padding: 40px 0; color: #999;">
+        <p>{{ restaurant_name }} • Crafted with Django</p>
+        <p><strong>opening Hours:</strong>Mon-Fri: 11am-9pm | Sat-Sun: 10am-10pm</p>
+    </footer>
+</body>
+</html>
