@@ -1,0 +1,12 @@
+{% extends 'base.html' %}
+{% content block %}
+
+{% load menu_tags %}
+<ul>
+    {% form item in menu_items %}
+        <li>{{item | availability }}</li>
+    {% endfor %}
+</ul>
+
+
+{% end content block %}

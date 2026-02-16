@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset= "UTF-8">
+        <title>Contact</title>
+    </head>
+    <body>
+        <h2>Contact Us</h2>
+        <form method="POST">
+            {% csfr_token %}
+            {{form.non_fields_errors}}
+            <p>
+                {{form.name.label_tag}}
+                {{form.name}}
+                {{form.name.errors}}
+            </p>
+
+            <p>
+                {{form.email.label_tag}}
+                {{form.email}}
+                {{form.email.errors}}
+            </p>
+
+            <p>
+                {{form.message.label_tag}}
+                {{form.message}}
+                {{form.message.errors}}
+            </p>
+            <hr>
+            {% if messages %}
+            {% for message in messages %}
+            <div class="alert alert-success">
+                {{message}}
+            </div>
+            {% endfor %}
+            {% endif %}
+
+            {{form.as_p}}
+            <div container mt-5>
+                <h1>contact us</h1>
+                <p>if u have any questions feel free to reach us</p>
+                <p class="contact-email"></p>
+                <a href="mailto:contact@example.com">contact@example.com</a>
+            </div>
+            
+            <!---{{ form.as_p }}----->
+            <button type="submit">Send</button>
+        </form>
+    </body>
+</html>
